@@ -1304,6 +1304,7 @@ Beyond academic research papers, several open-source projects and tools provide 
 | **Juno Open Health Tools** | Consent-gated MCP server that turns user-provided health notes into appointment agendas, question lists, symptom timelines, clinician briefs, and safety checklists without diagnosis or treatment recommendations | ![Star](https://img.shields.io/github/stars/MarshallBear1/juno-open-health-tools.svg?style=social&label=Star) <br> [GitHub](https://github.com/MarshallBear1/juno-open-health-tools) \| [MCP Server](https://juno-health-tools.vercel.app/api/mcp) |
 
 | **Genomic Agent Discovery** | Multi-agent MCP server for genomic analysis — specialized AI agents analyze raw DNA files across 12 databases (ClinVar, GWAS, AlphaMissense, CPIC, gnomAD, etc.) and coordinate findings through shared MCP tools. Privacy-first, runs 100% locally | ![Star](https://img.shields.io/github/stars/HelixGenomics/Genomic-Agent-Discovery.svg?style=social&label=Star) <br> [GitHub](https://github.com/HelixGenomics/Genomic-Agent-Discovery) |
+| **PeptideCompare.co MCP** | Free, no-auth remote MCP server returning verified cash prices across 457 US prescribing peptide & NAD+ telehealth clinics and FDA 503A compounding status (CC BY 4.0 dataset DOI `10.5281/zenodo.25139094`) | [MCP](https://peptidecompare.co/mcp) \| [Docs](https://peptidecompare.co/developers) \| [Dataset](https://github.com/founden-bot/us-peptide-prices) |
 
 ## Healthcare RAG & Knowledge Systems
 
