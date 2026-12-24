@@ -86,6 +86,7 @@ If you find our paper and repository helpful, please cite:
 # Latest Papers
 
 ## Year 2026
+1. [arxiv 2026.11] **BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents** [[paper]](https://arxiv.org/abs/2611.33935) [[Github]](https://github.com/bryanwong17/BayesPath)
 1. [arxiv 2026.8] **MARC v1: An Open-Source Multi-Agent Framework for Clinical AI Reasoning and Coordination** [[paper]](https://arxiv.org/abs/2608.13476) [[Github]](https://github.com/Penn-RAIL/MARC-v1)
 1. [arxiv 2026.8] **Auditable agentic AI for evidence-grounded thyroid ultrasound diagnosis and reporting** [[paper]](https://arxiv.org/abs/2608.12590)
 1. [arxiv 2026.8] **Social Chain of Thought: A Multi-Agent Architecture Grounded in Medical Differential Diagnosis Methodology** [[paper]](https://arxiv.org/abs/2608.11420)
@@ -751,6 +752,7 @@ _(Agents designed to process and reason over multiple data types like images, te
 
 | Title                                                                                                             | Venue         | Date    | Paper Link                                                | Project Page                                                                                                                                                               |
 | :---------------------------------------------------------------------------------------------------------------- | :------------ | :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **BayesPath: Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents** | arXiv | 2026.11 | [Paper](https://arxiv.org/abs/2611.33935) | ![Star](https://img.shields.io/github/stars/bryanwong17/BayesPath.svg?style=social&label=Star) <br> [GitHub](https://github.com/bryanwong17/BayesPath) |
 | **Trust but Verify:Evidence-Linked Multi-Agent Clinical Information Extraction in Pathology** | arXiv | 2026.07 | [Paper](https://arxiv.org/abs/2607.06435) | Not Available |
 | **Democratizing and accelerating AI-driven pathology research through agentic intelligence** | arXiv | 2026.06 | [Paper](https://arxiv.org/abs/2606.20677) | Not Available |
 | **Prompt, Plan, Extract: Zero-Shot Agentic LLMs Workflows for Lung Pathology Extraction from Clinical Narratives** | arXiv | 2026.06 | [Paper](https://arxiv.org/abs/2606.19852) | Not Available |
