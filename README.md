@@ -1324,6 +1324,7 @@ Beyond academic research papers, several open-source projects and tools provide 
 | Project | Description | Links |
 | :------ | :---------- | :---- |
 | **Taskade** | Open-source AI workspace for multi-agent workflow coordination, checklists, and team task automation — applicable to care-team task routing, intake triage, and SOP management | ![Star](https://img.shields.io/github/stars/taskade/taskade.svg?style=social&label=Star) <br> [GitHub](https://github.com/taskade/taskade) \| [Website](https://taskade.com) |
+| **CXRove** | 24/7 AI voice receptionists, phone number provisioning, website chat widgets, and hosted Streamable HTTP MCP v2 server for healthcare & dental clinic intake, appointment booking, after-hours triage, and warm human escalation | ![Star](https://img.shields.io/github/stars/amitcis-droid/cxrove-mcp.svg?style=social&label=Star) <br> [GitHub MCP](https://github.com/amitcis-droid/cxrove-mcp) \| [Website](https://www.cxrove.com) |
 
 ## Related Awesome Lists
 
