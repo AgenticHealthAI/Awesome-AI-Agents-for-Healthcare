@@ -1290,7 +1290,7 @@ Beyond academic research papers, several open-source projects and tools provide 
 
 ## Healthcare MCP Servers
 
-|Project | Description | Links |
+| Project | Description | Links |
 | :------ | :---------- | :---- |
 | **ToolUniverse** | Open-source scientific tool ecosystem with a native MCP server for biomedical research agents, supporting drug discovery, therapeutic reasoning, and literature retrieval; powers TxAgent | ![Star](https://img.shields.io/github/stars/mims-harvard/ToolUniverse.svg?style=social&label=Star) <br> [GitHub](https://github.com/mims-harvard/ToolUniverse) \| [Documentation](https://zitniklab.hms.harvard.edu/ToolUniverse/en/) |
 | **Healthcare MCP Public** | MCP server providing AI assistants access to FDA drug info, PubMed, clinical trials, ICD-10, and medical calculators | ![Star](https://img.shields.io/github/stars/Cicatriiz/healthcare-mcp-public.svg?style=social&label=Star) <br> [GitHub](https://github.com/Cicatriiz/healthcare-mcp-public) |
