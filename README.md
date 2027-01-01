@@ -1286,10 +1286,11 @@ Beyond academic research papers, several open-source projects and tools provide 
 | **AnveVoice** | AI voice agent for healthcare websites — schedules appointments, answers patient FAQs, handles intake forms, and speaks 50+ languages with <700ms latency | [Website](https://anvevoice.app) |
 | **OpenHealth** | Privacy-first AI health assistant that uses personal health data (blood tests, checkups, family history, symptoms) with local LLM support via Ollama — supports LLaMA, DeepSeek, GPT, Claude, and Gemini for personalized health insights | ![Star](https://img.shields.io/github/stars/OpenHealthForAll/open-health.svg?style=social&label=Star) <br> [GitHub](https://github.com/OpenHealthForAll/open-health) |
 | **HealthFraudML** | Open-source Python framework for healthcare claims fraud detection (upcoding, unbundling, phantom/duplicate billing) — rule-based billing auditor, 8-model ML comparison, SHAP explainability, and LLM-powered audit explanations | ![Star](https://img.shields.io/github/stars/bharath309/healthfraudml.svg?style=social&label=Star) <br> [GitHub](https://github.com/bharath309/healthfraudml) |
+| **MedSkills** | 12 bilingual (EN/AR) AI-agent skills for medical students — lectures, OSCE, oral exams, MCQs, Anki, ECG, labs, EBM and research — with installer, validator, tests and educational safety boundaries | ![Star](https://img.shields.io/github/stars/04110my/medical-student-skills.svg?style=social&label=Star) <br> [GitHub](https://github.com/04110my/medical-student-skills) \| [Website](https://04110my.github.io/medical-student-skills/) |
 
 ## Healthcare MCP Servers
 
-| Project | Description | Links |
+|Project | Description | Links |
 | :------ | :---------- | :---- |
 | **ToolUniverse** | Open-source scientific tool ecosystem with a native MCP server for biomedical research agents, supporting drug discovery, therapeutic reasoning, and literature retrieval; powers TxAgent | ![Star](https://img.shields.io/github/stars/mims-harvard/ToolUniverse.svg?style=social&label=Star) <br> [GitHub](https://github.com/mims-harvard/ToolUniverse) \| [Documentation](https://zitniklab.hms.harvard.edu/ToolUniverse/en/) |
 | **Healthcare MCP Public** | MCP server providing AI assistants access to FDA drug info, PubMed, clinical trials, ICD-10, and medical calculators | ![Star](https://img.shields.io/github/stars/Cicatriiz/healthcare-mcp-public.svg?style=social&label=Star) <br> [GitHub](https://github.com/Cicatriiz/healthcare-mcp-public) |
